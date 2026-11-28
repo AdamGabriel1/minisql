@@ -1,0 +1,8 @@
+[package]
+name = "minisql"
+version = "0.1.0"
+edition = "2021"
+description = "Mini motor de consulta SQL (SELECT) sobre arquivos CSV"
+license = "MIT"
+
+[dependencies]
