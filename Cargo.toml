@@ -1,8 +1,12 @@
 [package]
 name = "minisql"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2021"
 description = "Mini motor de consulta SQL (SELECT) sobre arquivos CSV"
 license = "MIT"
+repository = "https://github.com/AdamGabriel1/minisql"
+rust-version = "1.75"
+keywords = ["sql", "csv", "query"]
+categories = ["command-line-utilities", "database"]
 
 [dependencies]
